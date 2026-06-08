@@ -1,0 +1,1001 @@
+Review_ID,Product_Category,Review_Text,Rating,Review_Date
+REV1000,Clothing,Defective item. Stopped working suddenly and smells like smoke.,1,2026-03-13
+REV1001,Beauty,Excellent build quality and very durable. Five stars!,5,2026-03-24
+REV1002,Books,Very disappointed. It looks cheap and doesn't work well.,2,2026-04-10
+REV1003,Beauty,"Poor quality, completely waste of money. Do not buy.",1,2026-01-30
+REV1004,Clothing,Great quality for the price. Highly recommend to everyone.,5,2026-03-17
+REV1005,Beauty,Excellent build quality and very durable. Five stars!,4,2026-02-18
+REV1006,Books,Best purchase I have made this year. Extremely satisfied.,5,2026-04-02
+REV1007,Books,Absolutely love this product! It works perfectly and arrived fast.,5,2026-03-05
+REV1008,Books,Defective item. Stopped working suddenly and smells like smoke.,2,2026-01-07
+REV1009,Electronics,Absolutely love this product! It works perfectly and arrived fast.,5,2026-01-04
+REV1010,Clothing,Great quality for the price. Highly recommend to everyone.,4,2026-01-09
+REV1011,Beauty,Best purchase I have made this year. Extremely satisfied.,5,2026-04-02
+REV1012,Clothing,Excellent build quality and very durable. Five stars!,4,2026-02-16
+REV1013,Electronics,Great quality for the price. Highly recommend to everyone.,5,2026-01-04
+REV1014,Home & Kitchen,Great quality for the price. Highly recommend to everyone.,4,2026-04-03
+REV1015,Home & Kitchen,Best purchase I have made this year. Extremely satisfied.,4,2026-03-15
+REV1016,Clothing,"Very good product, easy to use and looks amazing.",5,2026-02-09
+REV1017,Beauty,Great quality for the price. Highly recommend to everyone.,5,2026-02-22
+REV1018,Electronics,"Very good product, easy to use and looks amazing.",5,2026-02-10
+REV1019,Beauty,Absolutely love this product! It works perfectly and arrived fast.,5,2026-03-12
+REV1020,Electronics,Excellent build quality and very durable. Five stars!,5,2026-03-29
+REV1021,Books,Arrived on time. It works fine but the color is slightly different.,3,2026-02-04
+REV1022,Electronics,Best purchase I have made this year. Extremely satisfied.,4,2026-02-10
+REV1023,Electronics,Absolutely love this product! It works perfectly and arrived fast.,4,2026-02-03
+REV1024,Beauty,Arrived on time. It works fine but the color is slightly different.,3,2026-03-27
+REV1025,Books,Excellent build quality and very durable. Five stars!,4,2026-02-16
+REV1026,Electronics,Arrived on time. It works fine but the color is slightly different.,3,2026-01-14
+REV1027,Electronics,Average quality. Decent product for a standard price.,3,2026-03-31
+REV1028,Clothing,Absolutely love this product! It works perfectly and arrived fast.,5,2026-03-04
+REV1029,Clothing,"Very good product, easy to use and looks amazing.",4,2026-01-04
+REV1030,Beauty,Best purchase I have made this year. Extremely satisfied.,4,2026-01-29
+REV1031,Beauty,Excellent build quality and very durable. Five stars!,5,2026-02-28
+REV1032,Clothing,Terrible product! Broke down within the first week of use.,1,2026-02-14
+REV1033,Beauty,Worst customer service and awful product performance.,2,2026-01-28
+REV1034,Clothing,Excellent build quality and very durable. Five stars!,4,2026-03-03
+REV1035,Home & Kitchen,Absolutely love this product! It works perfectly and arrived fast.,5,2026-03-30
+REV1036,Electronics,Absolutely love this product! It works perfectly and arrived fast.,5,2026-03-03
+REV1037,Clothing,Excellent build quality and very durable. Five stars!,5,2026-01-03
+REV1038,Electronics,Excellent build quality and very durable. Five stars!,4,2026-04-07
+REV1039,Home & Kitchen,Excellent build quality and very durable. Five stars!,5,2026-03-20
+REV1040,Electronics,Absolutely love this product! It works perfectly and arrived fast.,4,2026-03-03
+REV1041,Home & Kitchen,"Poor quality, completely waste of money. Do not buy.",1,2026-02-08
+REV1042,Books,Absolutely love this product! It works perfectly and arrived fast.,5,2026-02-25
+REV1043,Books,Best purchase I have made this year. Extremely satisfied.,4,2026-01-02
+REV1044,Beauty,Excellent build quality and very durable. Five stars!,5,2026-01-01
+REV1045,Home & Kitchen,Best purchase I have made this year. Extremely satisfied.,4,2026-03-31
+REV1046,Books,"Very good product, easy to use and looks amazing.",5,2026-01-17
+REV1047,Clothing,Very disappointed. It looks cheap and doesn't work well.,1,2026-03-27
+REV1048,Electronics,"Very good product, easy to use and looks amazing.",5,2026-02-28
+REV1049,Books,Best purchase I have made this year. Extremely satisfied.,4,2026-02-28
+REV1050,Books,"Not bad, but I expected a few more features.",3,2026-01-19
+REV1051,Clothing,"Poor quality, completely waste of money. Do not buy.",1,2026-02-09
+REV1052,Electronics,"It is okay, does the job but nothing extraordinary.",3,2026-02-26
+REV1053,Home & Kitchen,"Poor quality, completely waste of money. Do not buy.",1,2026-04-04
+REV1054,Books,Great quality for the price. Highly recommend to everyone.,5,2026-01-16
+REV1055,Electronics,Absolutely love this product! It works perfectly and arrived fast.,4,2026-01-02
+REV1056,Clothing,Excellent build quality and very durable. Five stars!,4,2026-02-01
+REV1057,Electronics,Excellent build quality and very durable. Five stars!,5,2026-01-19
+REV1058,Clothing,Worst customer service and awful product performance.,2,2026-02-02
+REV1059,Books,Worst customer service and awful product performance.,1,2026-02-05
+REV1060,Books,Excellent build quality and very durable. Five stars!,5,2026-03-30
+REV1061,Electronics,Great quality for the price. Highly recommend to everyone.,5,2026-03-23
+REV1062,Books,"Not bad, but I expected a few more features.",3,2026-02-10
+REV1063,Electronics,"Very good product, easy to use and looks amazing.",5,2026-01-14
+REV1064,Clothing,Excellent build quality and very durable. Five stars!,5,2026-01-08
+REV1065,Electronics,Best purchase I have made this year. Extremely satisfied.,5,2026-02-17
+REV1066,Books,"Very good product, easy to use and looks amazing.",5,2026-01-22
+REV1067,Books,Very disappointed. It looks cheap and doesn't work well.,2,2026-01-27
+REV1068,Home & Kitchen,Best purchase I have made this year. Extremely satisfied.,5,2026-04-07
+REV1069,Electronics,Excellent build quality and very durable. Five stars!,5,2026-03-02
+REV1070,Clothing,Absolutely love this product! It works perfectly and arrived fast.,5,2026-02-18
+REV1071,Clothing,Defective item. Stopped working suddenly and smells like smoke.,1,2026-04-03
+REV1072,Books,Decent item. Shipping took a little longer than expected.,3,2026-02-06
+REV1073,Electronics,Excellent build quality and very durable. Five stars!,4,2026-04-05
+REV1074,Clothing,Defective item. Stopped working suddenly and smells like smoke.,2,2026-03-04
+REV1075,Beauty,Excellent build quality and very durable. Five stars!,5,2026-02-02
+REV1076,Home & Kitchen,Great quality for the price. Highly recommend to everyone.,4,2026-04-05
+REV1077,Books,Great quality for the price. Highly recommend to everyone.,4,2026-01-24
+REV1078,Home & Kitchen,Great quality for the price. Highly recommend to everyone.,5,2026-01-02
+REV1079,Electronics,Very disappointed. It looks cheap and doesn't work well.,2,2026-01-09
+REV1080,Beauty,Excellent build quality and very durable. Five stars!,5,2026-01-26
+REV1081,Home & Kitchen,Worst customer service and awful product performance.,2,2026-01-13
+REV1082,Home & Kitchen,"Very good product, easy to use and looks amazing.",5,2026-02-05
+REV1083,Clothing,Best purchase I have made this year. Extremely satisfied.,4,2026-01-16
+REV1084,Books,Great quality for the price. Highly recommend to everyone.,5,2026-04-02
+REV1085,Home & Kitchen,Excellent build quality and very durable. Five stars!,4,2026-03-04
+REV1086,Electronics,"Very good product, easy to use and looks amazing.",5,2026-03-03
+REV1087,Home & Kitchen,Worst customer service and awful product performance.,2,2026-02-18
+REV1088,Home & Kitchen,Very disappointed. It looks cheap and doesn't work well.,2,2026-02-23
+REV1089,Clothing,"Very good product, easy to use and looks amazing.",5,2026-01-08
+REV1090,Clothing,Best purchase I have made this year. Extremely satisfied.,5,2026-01-05
+REV1091,Beauty,Excellent build quality and very durable. Five stars!,5,2026-04-04
+REV1092,Clothing,Excellent build quality and very durable. Five stars!,5,2026-01-30
+REV1093,Electronics,Best purchase I have made this year. Extremely satisfied.,5,2026-01-19
+REV1094,Home & Kitchen,"Very good product, easy to use and looks amazing.",5,2026-03-31
+REV1095,Electronics,Average quality. Decent product for a standard price.,3,2026-01-01
+REV1096,Home & Kitchen,Absolutely love this product! It works perfectly and arrived fast.,5,2026-02-03
+REV1097,Beauty,"Very good product, easy to use and looks amazing.",5,2026-01-16
+REV1098,Beauty,Best purchase I have made this year. Extremely satisfied.,4,2026-03-08
+REV1099,Home & Kitchen,Absolutely love this product! It works perfectly and arrived fast.,5,2026-03-27
+REV1100,Beauty,Absolutely love this product! It works perfectly and arrived fast.,5,2026-03-10
+REV1101,Clothing,Great quality for the price. Highly recommend to everyone.,5,2026-01-16
+REV1102,Home & Kitchen,Best purchase I have made this year. Extremely satisfied.,4,2026-02-08
+REV1103,Electronics,Great quality for the price. Highly recommend to everyone.,4,2026-01-23
+REV1104,Home & Kitchen,"Poor quality, completely waste of money. Do not buy.",1,2026-04-10
+REV1105,Clothing,Great quality for the price. Highly recommend to everyone.,5,2026-01-19
+REV1106,Electronics,Great quality for the price. Highly recommend to everyone.,4,2026-01-04
+REV1107,Electronics,Very disappointed. It looks cheap and doesn't work well.,2,2026-02-01
+REV1108,Clothing,Excellent build quality and very durable. Five stars!,4,2026-02-19
+REV1109,Clothing,Excellent build quality and very durable. Five stars!,5,2026-03-02
+REV1110,Books,Terrible product! Broke down within the first week of use.,1,2026-03-08
+REV1111,Electronics,"Not bad, but I expected a few more features.",3,2026-02-12
+REV1112,Beauty,Great quality for the price. Highly recommend to everyone.,5,2026-04-05
+REV1113,Beauty,Absolutely love this product! It works perfectly and arrived fast.,5,2026-02-04
+REV1114,Home & Kitchen,Great quality for the price. Highly recommend to everyone.,5,2026-01-26
+REV1115,Home & Kitchen,Best purchase I have made this year. Extremely satisfied.,5,2026-01-07
+REV1116,Home & Kitchen,Decent item. Shipping took a little longer than expected.,3,2026-03-16
+REV1117,Clothing,Great quality for the price. Highly recommend to everyone.,4,2026-02-05
+REV1118,Beauty,Arrived on time. It works fine but the color is slightly different.,3,2026-03-05
+REV1119,Electronics,Average quality. Decent product for a standard price.,3,2026-02-05
+REV1120,Electronics,Decent item. Shipping took a little longer than expected.,3,2026-01-24
+REV1121,Clothing,Absolutely love this product! It works perfectly and arrived fast.,4,2026-01-13
+REV1122,Books,Absolutely love this product! It works perfectly and arrived fast.,5,2026-01-17
+REV1123,Clothing,Defective item. Stopped working suddenly and smells like smoke.,2,2026-03-27
+REV1124,Books,Best purchase I have made this year. Extremely satisfied.,5,2026-04-10
+REV1125,Beauty,Terrible product! Broke down within the first week of use.,1,2026-03-17
+REV1126,Clothing,Very disappointed. It looks cheap and doesn't work well.,1,2026-02-21
+REV1127,Home & Kitchen,Excellent build quality and very durable. Five stars!,4,2026-03-10
+REV1128,Clothing,Best purchase I have made this year. Extremely satisfied.,5,2026-03-26
+REV1129,Beauty,Decent item. Shipping took a little longer than expected.,3,2026-02-26
+REV1130,Beauty,Great quality for the price. Highly recommend to everyone.,4,2026-02-08
+REV1131,Beauty,Arrived on time. It works fine but the color is slightly different.,3,2026-04-03
+REV1132,Books,Absolutely love this product! It works perfectly and arrived fast.,5,2026-03-17
+REV1133,Home & Kitchen,Defective item. Stopped working suddenly and smells like smoke.,2,2026-01-17
+REV1134,Beauty,Great quality for the price. Highly recommend to everyone.,5,2026-01-09
+REV1135,Books,Decent item. Shipping took a little longer than expected.,3,2026-01-05
+REV1136,Beauty,"Very good product, easy to use and looks amazing.",5,2026-01-08
+REV1137,Electronics,Terrible product! Broke down within the first week of use.,2,2026-01-17
+REV1138,Beauty,"Not bad, but I expected a few more features.",3,2026-03-11
+REV1139,Books,Arrived on time. It works fine but the color is slightly different.,3,2026-02-23
+REV1140,Home & Kitchen,Very disappointed. It looks cheap and doesn't work well.,1,2026-02-08
+REV1141,Beauty,Great quality for the price. Highly recommend to everyone.,5,2026-04-02
+REV1142,Clothing,Absolutely love this product! It works perfectly and arrived fast.,5,2026-03-02
+REV1143,Electronics,"It is okay, does the job but nothing extraordinary.",3,2026-04-02
+REV1144,Clothing,Absolutely love this product! It works perfectly and arrived fast.,5,2026-02-25
+REV1145,Beauty,Defective item. Stopped working suddenly and smells like smoke.,1,2026-02-13
+REV1146,Beauty,"Very good product, easy to use and looks amazing.",5,2026-01-21
+REV1147,Books,Very disappointed. It looks cheap and doesn't work well.,1,2026-02-05
+REV1148,Books,Terrible product! Broke down within the first week of use.,1,2026-01-18
+REV1149,Electronics,"It is okay, does the job but nothing extraordinary.",3,2026-01-31
+REV1150,Beauty,"It is okay, does the job but nothing extraordinary.",3,2026-01-03
+REV1151,Books,Best purchase I have made this year. Extremely satisfied.,5,2026-04-06
+REV1152,Clothing,Best purchase I have made this year. Extremely satisfied.,5,2026-04-02
+REV1153,Home & Kitchen,Great quality for the price. Highly recommend to everyone.,5,2026-03-01
+REV1154,Clothing,Best purchase I have made this year. Extremely satisfied.,5,2026-02-10
+REV1155,Books,"It is okay, does the job but nothing extraordinary.",3,2026-01-17
+REV1156,Electronics,Best purchase I have made this year. Extremely satisfied.,4,2026-03-18
+REV1157,Beauty,"Very good product, easy to use and looks amazing.",5,2026-02-04
+REV1158,Home & Kitchen,Absolutely love this product! It works perfectly and arrived fast.,4,2026-03-10
+REV1159,Home & Kitchen,Great quality for the price. Highly recommend to everyone.,5,2026-01-30
+REV1160,Books,Absolutely love this product! It works perfectly and arrived fast.,5,2026-02-02
+REV1161,Home & Kitchen,Very disappointed. It looks cheap and doesn't work well.,1,2026-02-18
+REV1162,Beauty,Arrived on time. It works fine but the color is slightly different.,3,2026-03-30
+REV1163,Books,Great quality for the price. Highly recommend to everyone.,4,2026-02-02
+REV1164,Electronics,"Very good product, easy to use and looks amazing.",4,2026-01-01
+REV1165,Clothing,Defective item. Stopped working suddenly and smells like smoke.,2,2026-04-05
+REV1166,Books,"Very good product, easy to use and looks amazing.",4,2026-02-22
+REV1167,Home & Kitchen,Defective item. Stopped working suddenly and smells like smoke.,2,2026-01-17
+REV1168,Electronics,"Very good product, easy to use and looks amazing.",5,2026-02-20
+REV1169,Beauty,Absolutely love this product! It works perfectly and arrived fast.,5,2026-03-06
+REV1170,Home & Kitchen,Great quality for the price. Highly recommend to everyone.,5,2026-03-13
+REV1171,Home & Kitchen,Excellent build quality and very durable. Five stars!,4,2026-01-03
+REV1172,Home & Kitchen,Worst customer service and awful product performance.,2,2026-02-23
+REV1173,Beauty,Absolutely love this product! It works perfectly and arrived fast.,5,2026-02-26
+REV1174,Beauty,Excellent build quality and very durable. Five stars!,4,2026-03-07
+REV1175,Books,Worst customer service and awful product performance.,1,2026-03-05
+REV1176,Home & Kitchen,Great quality for the price. Highly recommend to everyone.,5,2026-04-08
+REV1177,Books,Best purchase I have made this year. Extremely satisfied.,5,2026-04-08
+REV1178,Electronics,Best purchase I have made this year. Extremely satisfied.,4,2026-03-29
+REV1179,Home & Kitchen,Defective item. Stopped working suddenly and smells like smoke.,2,2026-01-05
+REV1180,Clothing,Great quality for the price. Highly recommend to everyone.,4,2026-01-17
+REV1181,Electronics,"Very good product, easy to use and looks amazing.",5,2026-03-29
+REV1182,Home & Kitchen,"Very good product, easy to use and looks amazing.",4,2026-03-07
+REV1183,Books,Excellent build quality and very durable. Five stars!,4,2026-03-16
+REV1184,Electronics,Excellent build quality and very durable. Five stars!,4,2026-03-21
+REV1185,Clothing,Absolutely love this product! It works perfectly and arrived fast.,5,2026-02-25
+REV1186,Books,Defective item. Stopped working suddenly and smells like smoke.,2,2026-01-27
+REV1187,Home & Kitchen,Excellent build quality and very durable. Five stars!,4,2026-02-20
+REV1188,Beauty,Great quality for the price. Highly recommend to everyone.,5,2026-04-02
+REV1189,Beauty,Absolutely love this product! It works perfectly and arrived fast.,5,2026-03-11
+REV1190,Beauty,Great quality for the price. Highly recommend to everyone.,4,2026-03-31
+REV1191,Electronics,Excellent build quality and very durable. Five stars!,4,2026-02-14
+REV1192,Electronics,Absolutely love this product! It works perfectly and arrived fast.,5,2026-02-16
+REV1193,Books,Terrible product! Broke down within the first week of use.,1,2026-03-02
+REV1194,Home & Kitchen,Terrible product! Broke down within the first week of use.,2,2026-01-08
+REV1195,Books,Great quality for the price. Highly recommend to everyone.,5,2026-03-20
+REV1196,Clothing,Great quality for the price. Highly recommend to everyone.,5,2026-03-29
+REV1197,Beauty,Excellent build quality and very durable. Five stars!,5,2026-02-28
+REV1198,Books,"Poor quality, completely waste of money. Do not buy.",2,2026-01-18
+REV1199,Books,Absolutely love this product! It works perfectly and arrived fast.,5,2026-03-05
+REV1200,Beauty,Absolutely love this product! It works perfectly and arrived fast.,5,2026-02-08
+REV1201,Electronics,Best purchase I have made this year. Extremely satisfied.,5,2026-03-31
+REV1202,Electronics,Terrible product! Broke down within the first week of use.,2,2026-03-25
+REV1203,Clothing,Best purchase I have made this year. Extremely satisfied.,5,2026-01-18
+REV1204,Home & Kitchen,Absolutely love this product! It works perfectly and arrived fast.,4,2026-02-09
+REV1205,Clothing,"Very good product, easy to use and looks amazing.",5,2026-02-10
+REV1206,Clothing,Excellent build quality and very durable. Five stars!,4,2026-04-08
+REV1207,Books,Defective item. Stopped working suddenly and smells like smoke.,1,2026-02-02
+REV1208,Beauty,Excellent build quality and very durable. Five stars!,5,2026-01-04
+REV1209,Electronics,"Very good product, easy to use and looks amazing.",5,2026-01-31
+REV1210,Clothing,"Poor quality, completely waste of money. Do not buy.",1,2026-01-06
+REV1211,Clothing,Terrible product! Broke down within the first week of use.,1,2026-01-04
+REV1212,Books,Very disappointed. It looks cheap and doesn't work well.,2,2026-03-07
+REV1213,Home & Kitchen,"Very good product, easy to use and looks amazing.",5,2026-02-13
+REV1214,Home & Kitchen,Best purchase I have made this year. Extremely satisfied.,5,2026-01-19
+REV1215,Electronics,"It is okay, does the job but nothing extraordinary.",3,2026-01-12
+REV1216,Home & Kitchen,Decent item. Shipping took a little longer than expected.,3,2026-02-07
+REV1217,Books,Very disappointed. It looks cheap and doesn't work well.,1,2026-03-18
+REV1218,Books,Great quality for the price. Highly recommend to everyone.,5,2026-02-19
+REV1219,Beauty,Great quality for the price. Highly recommend to everyone.,5,2026-02-13
+REV1220,Beauty,"It is okay, does the job but nothing extraordinary.",3,2026-03-25
+REV1221,Beauty,Excellent build quality and very durable. Five stars!,5,2026-01-09
+REV1222,Books,"Very good product, easy to use and looks amazing.",5,2026-02-18
+REV1223,Clothing,Defective item. Stopped working suddenly and smells like smoke.,1,2026-03-19
+REV1224,Books,Very disappointed. It looks cheap and doesn't work well.,1,2026-03-17
+REV1225,Books,Worst customer service and awful product performance.,1,2026-03-05
+REV1226,Beauty,Best purchase I have made this year. Extremely satisfied.,5,2026-01-14
+REV1227,Books,Excellent build quality and very durable. Five stars!,5,2026-01-05
+REV1228,Books,Best purchase I have made this year. Extremely satisfied.,4,2026-03-03
+REV1229,Electronics,"Poor quality, completely waste of money. Do not buy.",2,2026-03-30
+REV1230,Books,Absolutely love this product! It works perfectly and arrived fast.,4,2026-04-07
+REV1231,Electronics,"Very good product, easy to use and looks amazing.",5,2026-03-07
+REV1232,Books,Excellent build quality and very durable. Five stars!,4,2026-03-11
+REV1233,Books,Best purchase I have made this year. Extremely satisfied.,5,2026-03-05
+REV1234,Beauty,Excellent build quality and very durable. Five stars!,4,2026-04-04
+REV1235,Clothing,Terrible product! Broke down within the first week of use.,1,2026-02-26
+REV1236,Beauty,Absolutely love this product! It works perfectly and arrived fast.,5,2026-02-24
+REV1237,Clothing,"Very good product, easy to use and looks amazing.",4,2026-01-10
+REV1238,Books,Decent item. Shipping took a little longer than expected.,3,2026-02-07
+REV1239,Clothing,"Very good product, easy to use and looks amazing.",4,2026-02-21
+REV1240,Beauty,Best purchase I have made this year. Extremely satisfied.,4,2026-03-09
+REV1241,Beauty,Arrived on time. It works fine but the color is slightly different.,3,2026-04-05
+REV1242,Books,Excellent build quality and very durable. Five stars!,4,2026-01-26
+REV1243,Books,Great quality for the price. Highly recommend to everyone.,5,2026-01-11
+REV1244,Home & Kitchen,"Poor quality, completely waste of money. Do not buy.",1,2026-01-12
+REV1245,Beauty,Absolutely love this product! It works perfectly and arrived fast.,5,2026-03-23
+REV1246,Electronics,Excellent build quality and very durable. Five stars!,5,2026-03-01
+REV1247,Clothing,"Very good product, easy to use and looks amazing.",5,2026-03-09
+REV1248,Beauty,Average quality. Decent product for a standard price.,3,2026-04-02
+REV1249,Electronics,Absolutely love this product! It works perfectly and arrived fast.,4,2026-01-29
+REV1250,Books,"Very good product, easy to use and looks amazing.",4,2026-02-15
+REV1251,Beauty,Absolutely love this product! It works perfectly and arrived fast.,5,2026-02-05
+REV1252,Electronics,Very disappointed. It looks cheap and doesn't work well.,2,2026-02-24
+REV1253,Beauty,Absolutely love this product! It works perfectly and arrived fast.,5,2026-02-22
+REV1254,Home & Kitchen,Terrible product! Broke down within the first week of use.,2,2026-01-26
+REV1255,Books,Great quality for the price. Highly recommend to everyone.,5,2026-01-25
+REV1256,Books,"Poor quality, completely waste of money. Do not buy.",1,2026-01-07
+REV1257,Books,Arrived on time. It works fine but the color is slightly different.,3,2026-01-17
+REV1258,Books,Absolutely love this product! It works perfectly and arrived fast.,4,2026-02-20
+REV1259,Clothing,Absolutely love this product! It works perfectly and arrived fast.,4,2026-03-29
+REV1260,Electronics,Average quality. Decent product for a standard price.,3,2026-01-22
+REV1261,Clothing,Absolutely love this product! It works perfectly and arrived fast.,5,2026-02-18
+REV1262,Clothing,Best purchase I have made this year. Extremely satisfied.,4,2026-01-20
+REV1263,Beauty,Absolutely love this product! It works perfectly and arrived fast.,5,2026-03-12
+REV1264,Beauty,Excellent build quality and very durable. Five stars!,5,2026-02-20
+REV1265,Books,"Very good product, easy to use and looks amazing.",5,2026-01-30
+REV1266,Electronics,Excellent build quality and very durable. Five stars!,5,2026-01-30
+REV1267,Home & Kitchen,Great quality for the price. Highly recommend to everyone.,5,2026-02-16
+REV1268,Home & Kitchen,Excellent build quality and very durable. Five stars!,4,2026-04-04
+REV1269,Clothing,Excellent build quality and very durable. Five stars!,5,2026-01-29
+REV1270,Home & Kitchen,Best purchase I have made this year. Extremely satisfied.,5,2026-02-03
+REV1271,Electronics,Great quality for the price. Highly recommend to everyone.,5,2026-04-02
+REV1272,Beauty,Excellent build quality and very durable. Five stars!,4,2026-02-26
+REV1273,Books,Absolutely love this product! It works perfectly and arrived fast.,4,2026-03-13
+REV1274,Beauty,Best purchase I have made this year. Extremely satisfied.,5,2026-04-07
+REV1275,Home & Kitchen,Very disappointed. It looks cheap and doesn't work well.,2,2026-03-29
+REV1276,Clothing,Defective item. Stopped working suddenly and smells like smoke.,1,2026-02-23
+REV1277,Home & Kitchen,Absolutely love this product! It works perfectly and arrived fast.,5,2026-01-07
+REV1278,Beauty,Best purchase I have made this year. Extremely satisfied.,5,2026-01-19
+REV1279,Beauty,Absolutely love this product! It works perfectly and arrived fast.,4,2026-01-02
+REV1280,Beauty,Excellent build quality and very durable. Five stars!,5,2026-01-02
+REV1281,Clothing,Terrible product! Broke down within the first week of use.,2,2026-02-06
+REV1282,Home & Kitchen,Worst customer service and awful product performance.,2,2026-04-09
+REV1283,Home & Kitchen,"It is okay, does the job but nothing extraordinary.",3,2026-01-24
+REV1284,Home & Kitchen,Absolutely love this product! It works perfectly and arrived fast.,4,2026-02-28
+REV1285,Home & Kitchen,Absolutely love this product! It works perfectly and arrived fast.,5,2026-01-14
+REV1286,Home & Kitchen,Excellent build quality and very durable. Five stars!,4,2026-03-14
+REV1287,Clothing,"Very good product, easy to use and looks amazing.",5,2026-01-29
+REV1288,Home & Kitchen,Great quality for the price. Highly recommend to everyone.,5,2026-03-16
+REV1289,Beauty,"Poor quality, completely waste of money. Do not buy.",2,2026-02-10
+REV1290,Electronics,"Very good product, easy to use and looks amazing.",4,2026-03-17
+REV1291,Home & Kitchen,Absolutely love this product! It works perfectly and arrived fast.,5,2026-01-27
+REV1292,Books,"Very good product, easy to use and looks amazing.",4,2026-01-12
+REV1293,Electronics,"Very good product, easy to use and looks amazing.",4,2026-01-10
+REV1294,Electronics,Great quality for the price. Highly recommend to everyone.,4,2026-04-02
+REV1295,Home & Kitchen,Excellent build quality and very durable. Five stars!,5,2026-03-06
+REV1296,Beauty,"Very good product, easy to use and looks amazing.",4,2026-01-26
+REV1297,Beauty,Worst customer service and awful product performance.,2,2026-01-11
+REV1298,Electronics,Average quality. Decent product for a standard price.,3,2026-04-09
+REV1299,Beauty,Best purchase I have made this year. Extremely satisfied.,4,2026-02-05
+REV1300,Books,Excellent build quality and very durable. Five stars!,4,2026-03-22
+REV1301,Beauty,Great quality for the price. Highly recommend to everyone.,5,2026-03-14
+REV1302,Home & Kitchen,Absolutely love this product! It works perfectly and arrived fast.,5,2026-03-14
+REV1303,Electronics,Great quality for the price. Highly recommend to everyone.,4,2026-02-12
+REV1304,Electronics,Great quality for the price. Highly recommend to everyone.,5,2026-01-03
+REV1305,Beauty,Great quality for the price. Highly recommend to everyone.,5,2026-02-20
+REV1306,Clothing,Excellent build quality and very durable. Five stars!,5,2026-02-13
+REV1307,Books,"Poor quality, completely waste of money. Do not buy.",1,2026-01-17
+REV1308,Electronics,Best purchase I have made this year. Extremely satisfied.,4,2026-02-16
+REV1309,Books,"It is okay, does the job but nothing extraordinary.",3,2026-01-21
+REV1310,Beauty,"It is okay, does the job but nothing extraordinary.",3,2026-03-11
+REV1311,Home & Kitchen,Excellent build quality and very durable. Five stars!,4,2026-01-15
+REV1312,Home & Kitchen,Great quality for the price. Highly recommend to everyone.,5,2026-01-26
+REV1313,Electronics,Great quality for the price. Highly recommend to everyone.,5,2026-03-26
+REV1314,Beauty,Average quality. Decent product for a standard price.,3,2026-02-17
+REV1315,Books,Worst customer service and awful product performance.,1,2026-03-23
+REV1316,Books,Excellent build quality and very durable. Five stars!,5,2026-01-17
+REV1317,Clothing,Excellent build quality and very durable. Five stars!,5,2026-04-08
+REV1318,Beauty,Best purchase I have made this year. Extremely satisfied.,4,2026-03-31
+REV1319,Electronics,Absolutely love this product! It works perfectly and arrived fast.,4,2026-03-27
+REV1320,Beauty,"Very good product, easy to use and looks amazing.",4,2026-01-16
+REV1321,Home & Kitchen,Very disappointed. It looks cheap and doesn't work well.,2,2026-03-07
+REV1322,Home & Kitchen,Defective item. Stopped working suddenly and smells like smoke.,1,2026-01-13
+REV1323,Home & Kitchen,Very disappointed. It looks cheap and doesn't work well.,1,2026-04-09
+REV1324,Clothing,"Very good product, easy to use and looks amazing.",5,2026-04-03
+REV1325,Clothing,Best purchase I have made this year. Extremely satisfied.,4,2026-02-25
+REV1326,Electronics,"Not bad, but I expected a few more features.",3,2026-01-25
+REV1327,Beauty,Arrived on time. It works fine but the color is slightly different.,3,2026-02-18
+REV1328,Beauty,Great quality for the price. Highly recommend to everyone.,5,2026-01-30
+REV1329,Clothing,"It is okay, does the job but nothing extraordinary.",3,2026-02-06
+REV1330,Electronics,Terrible product! Broke down within the first week of use.,1,2026-03-20
+REV1331,Electronics,Best purchase I have made this year. Extremely satisfied.,5,2026-03-09
+REV1332,Books,Defective item. Stopped working suddenly and smells like smoke.,1,2026-03-02
+REV1333,Books,Excellent build quality and very durable. Five stars!,4,2026-02-08
+REV1334,Beauty,Worst customer service and awful product performance.,1,2026-03-12
+REV1335,Clothing,"Very good product, easy to use and looks amazing.",5,2026-01-20
+REV1336,Beauty,Very disappointed. It looks cheap and doesn't work well.,2,2026-03-15
+REV1337,Home & Kitchen,Absolutely love this product! It works perfectly and arrived fast.,5,2026-02-10
+REV1338,Home & Kitchen,Decent item. Shipping took a little longer than expected.,3,2026-01-06
+REV1339,Beauty,Absolutely love this product! It works perfectly and arrived fast.,4,2026-03-28
+REV1340,Electronics,Very disappointed. It looks cheap and doesn't work well.,1,2026-03-02
+REV1341,Home & Kitchen,Absolutely love this product! It works perfectly and arrived fast.,4,2026-03-23
+REV1342,Books,Defective item. Stopped working suddenly and smells like smoke.,2,2026-01-13
+REV1343,Electronics,"Very good product, easy to use and looks amazing.",4,2026-01-14
+REV1344,Home & Kitchen,Excellent build quality and very durable. Five stars!,4,2026-02-25
+REV1345,Books,Excellent build quality and very durable. Five stars!,5,2026-01-09
+REV1346,Electronics,Terrible product! Broke down within the first week of use.,2,2026-02-11
+REV1347,Electronics,Great quality for the price. Highly recommend to everyone.,4,2026-02-28
+REV1348,Clothing,Excellent build quality and very durable. Five stars!,5,2026-03-13
+REV1349,Beauty,"Very good product, easy to use and looks amazing.",5,2026-01-18
+REV1350,Clothing,"Very good product, easy to use and looks amazing.",5,2026-01-28
+REV1351,Beauty,Defective item. Stopped working suddenly and smells like smoke.,2,2026-02-09
+REV1352,Beauty,"Poor quality, completely waste of money. Do not buy.",1,2026-03-08
+REV1353,Books,Very disappointed. It looks cheap and doesn't work well.,2,2026-02-02
+REV1354,Clothing,Terrible product! Broke down within the first week of use.,2,2026-02-28
+REV1355,Beauty,Defective item. Stopped working suddenly and smells like smoke.,2,2026-03-30
+REV1356,Home & Kitchen,Best purchase I have made this year. Extremely satisfied.,5,2026-01-27
+REV1357,Beauty,Terrible product! Broke down within the first week of use.,2,2026-02-27
+REV1358,Books,"Poor quality, completely waste of money. Do not buy.",2,2026-02-11
+REV1359,Books,Great quality for the price. Highly recommend to everyone.,5,2026-02-08
+REV1360,Clothing,"Very good product, easy to use and looks amazing.",4,2026-03-18
+REV1361,Clothing,"Very good product, easy to use and looks amazing.",5,2026-04-06
+REV1362,Books,"Poor quality, completely waste of money. Do not buy.",1,2026-01-17
+REV1363,Clothing,Excellent build quality and very durable. Five stars!,5,2026-02-04
+REV1364,Home & Kitchen,Best purchase I have made this year. Extremely satisfied.,4,2026-04-08
+REV1365,Clothing,"Very good product, easy to use and looks amazing.",5,2026-02-06
+REV1366,Clothing,Great quality for the price. Highly recommend to everyone.,5,2026-04-10
+REV1367,Clothing,Best purchase I have made this year. Extremely satisfied.,5,2026-01-17
+REV1368,Electronics,Great quality for the price. Highly recommend to everyone.,4,2026-03-06
+REV1369,Books,Defective item. Stopped working suddenly and smells like smoke.,2,2026-01-14
+REV1370,Clothing,"Not bad, but I expected a few more features.",3,2026-04-09
+REV1371,Beauty,Excellent build quality and very durable. Five stars!,5,2026-01-29
+REV1372,Electronics,Excellent build quality and very durable. Five stars!,5,2026-03-20
+REV1373,Books,Average quality. Decent product for a standard price.,3,2026-01-26
+REV1374,Home & Kitchen,Very disappointed. It looks cheap and doesn't work well.,1,2026-03-22
+REV1375,Beauty,Defective item. Stopped working suddenly and smells like smoke.,2,2026-01-15
+REV1376,Beauty,Great quality for the price. Highly recommend to everyone.,5,2026-02-01
+REV1377,Clothing,Arrived on time. It works fine but the color is slightly different.,3,2026-01-27
+REV1378,Electronics,Worst customer service and awful product performance.,1,2026-02-25
+REV1379,Beauty,Defective item. Stopped working suddenly and smells like smoke.,1,2026-03-21
+REV1380,Books,Terrible product! Broke down within the first week of use.,1,2026-01-19
+REV1381,Beauty,"Poor quality, completely waste of money. Do not buy.",1,2026-01-01
+REV1382,Clothing,Decent item. Shipping took a little longer than expected.,3,2026-02-03
+REV1383,Books,Best purchase I have made this year. Extremely satisfied.,5,2026-01-25
+REV1384,Home & Kitchen,Very disappointed. It looks cheap and doesn't work well.,2,2026-03-21
+REV1385,Clothing,"Very good product, easy to use and looks amazing.",5,2026-01-17
+REV1386,Beauty,Great quality for the price. Highly recommend to everyone.,5,2026-01-27
+REV1387,Clothing,Best purchase I have made this year. Extremely satisfied.,5,2026-04-03
+REV1388,Beauty,Worst customer service and awful product performance.,1,2026-01-03
+REV1389,Electronics,Absolutely love this product! It works perfectly and arrived fast.,5,2026-03-12
+REV1390,Clothing,Absolutely love this product! It works perfectly and arrived fast.,5,2026-01-09
+REV1391,Clothing,Excellent build quality and very durable. Five stars!,5,2026-01-02
+REV1392,Beauty,Great quality for the price. Highly recommend to everyone.,5,2026-01-21
+REV1393,Home & Kitchen,Excellent build quality and very durable. Five stars!,4,2026-04-05
+REV1394,Beauty,Arrived on time. It works fine but the color is slightly different.,3,2026-02-10
+REV1395,Books,Best purchase I have made this year. Extremely satisfied.,5,2026-01-17
+REV1396,Electronics,Best purchase I have made this year. Extremely satisfied.,4,2026-03-20
+REV1397,Clothing,Great quality for the price. Highly recommend to everyone.,5,2026-02-09
+REV1398,Clothing,Absolutely love this product! It works perfectly and arrived fast.,5,2026-04-07
+REV1399,Electronics,"Very good product, easy to use and looks amazing.",5,2026-02-02
+REV1400,Clothing,Great quality for the price. Highly recommend to everyone.,5,2026-03-07
+REV1401,Home & Kitchen,"Poor quality, completely waste of money. Do not buy.",2,2026-04-08
+REV1402,Clothing,"Very good product, easy to use and looks amazing.",5,2026-03-16
+REV1403,Books,Terrible product! Broke down within the first week of use.,2,2026-01-09
+REV1404,Electronics,Average quality. Decent product for a standard price.,3,2026-01-08
+REV1405,Clothing,Very disappointed. It looks cheap and doesn't work well.,2,2026-03-03
+REV1406,Books,"Poor quality, completely waste of money. Do not buy.",2,2026-01-04
+REV1407,Home & Kitchen,Best purchase I have made this year. Extremely satisfied.,4,2026-02-10
+REV1408,Home & Kitchen,Best purchase I have made this year. Extremely satisfied.,4,2026-03-23
+REV1409,Clothing,Excellent build quality and very durable. Five stars!,5,2026-02-14
+REV1410,Home & Kitchen,"Very good product, easy to use and looks amazing.",5,2026-04-10
+REV1411,Beauty,Arrived on time. It works fine but the color is slightly different.,3,2026-02-24
+REV1412,Clothing,Excellent build quality and very durable. Five stars!,4,2026-01-18
+REV1413,Beauty,Very disappointed. It looks cheap and doesn't work well.,1,2026-02-28
+REV1414,Clothing,"Very good product, easy to use and looks amazing.",5,2026-02-04
+REV1415,Beauty,Absolutely love this product! It works perfectly and arrived fast.,4,2026-03-20
+REV1416,Clothing,Great quality for the price. Highly recommend to everyone.,5,2026-03-26
+REV1417,Beauty,Worst customer service and awful product performance.,2,2026-02-06
+REV1418,Clothing,Best purchase I have made this year. Extremely satisfied.,5,2026-01-20
+REV1419,Home & Kitchen,Terrible product! Broke down within the first week of use.,2,2026-04-06
+REV1420,Clothing,Best purchase I have made this year. Extremely satisfied.,5,2026-04-08
+REV1421,Home & Kitchen,Great quality for the price. Highly recommend to everyone.,4,2026-02-05
+REV1422,Books,Excellent build quality and very durable. Five stars!,4,2026-01-12
+REV1423,Beauty,Absolutely love this product! It works perfectly and arrived fast.,4,2026-01-21
+REV1424,Books,Average quality. Decent product for a standard price.,3,2026-04-10
+REV1425,Clothing,"Very good product, easy to use and looks amazing.",5,2026-01-02
+REV1426,Beauty,Best purchase I have made this year. Extremely satisfied.,5,2026-02-10
+REV1427,Beauty,Best purchase I have made this year. Extremely satisfied.,4,2026-03-30
+REV1428,Home & Kitchen,Excellent build quality and very durable. Five stars!,5,2026-01-17
+REV1429,Electronics,Very disappointed. It looks cheap and doesn't work well.,1,2026-03-07
+REV1430,Beauty,Best purchase I have made this year. Extremely satisfied.,5,2026-03-06
+REV1431,Clothing,Very disappointed. It looks cheap and doesn't work well.,1,2026-02-16
+REV1432,Home & Kitchen,Great quality for the price. Highly recommend to everyone.,5,2026-01-14
+REV1433,Beauty,Absolutely love this product! It works perfectly and arrived fast.,5,2026-04-04
+REV1434,Electronics,Excellent build quality and very durable. Five stars!,4,2026-01-08
+REV1435,Clothing,"Not bad, but I expected a few more features.",3,2026-03-05
+REV1436,Clothing,"Very good product, easy to use and looks amazing.",5,2026-02-06
+REV1437,Clothing,Best purchase I have made this year. Extremely satisfied.,4,2026-02-13
+REV1438,Clothing,Great quality for the price. Highly recommend to everyone.,4,2026-01-20
+REV1439,Home & Kitchen,Best purchase I have made this year. Extremely satisfied.,5,2026-02-06
+REV1440,Home & Kitchen,"Very good product, easy to use and looks amazing.",5,2026-02-04
+REV1441,Beauty,Absolutely love this product! It works perfectly and arrived fast.,5,2026-02-02
+REV1442,Books,"Very good product, easy to use and looks amazing.",5,2026-01-20
+REV1443,Home & Kitchen,"Poor quality, completely waste of money. Do not buy.",1,2026-02-12
+REV1444,Electronics,Excellent build quality and very durable. Five stars!,4,2026-02-26
+REV1445,Home & Kitchen,Best purchase I have made this year. Extremely satisfied.,5,2026-02-07
+REV1446,Beauty,Great quality for the price. Highly recommend to everyone.,5,2026-02-19
+REV1447,Clothing,"It is okay, does the job but nothing extraordinary.",3,2026-03-26
+REV1448,Beauty,Great quality for the price. Highly recommend to everyone.,4,2026-01-05
+REV1449,Electronics,Very disappointed. It looks cheap and doesn't work well.,2,2026-03-31
+REV1450,Home & Kitchen,Absolutely love this product! It works perfectly and arrived fast.,5,2026-03-23
+REV1451,Home & Kitchen,Very disappointed. It looks cheap and doesn't work well.,2,2026-03-17
+REV1452,Electronics,"It is okay, does the job but nothing extraordinary.",3,2026-02-02
+REV1453,Books,Defective item. Stopped working suddenly and smells like smoke.,1,2026-01-14
+REV1454,Beauty,Best purchase I have made this year. Extremely satisfied.,4,2026-03-03
+REV1455,Home & Kitchen,Terrible product! Broke down within the first week of use.,1,2026-03-11
+REV1456,Electronics,"Very good product, easy to use and looks amazing.",4,2026-02-17
+REV1457,Electronics,Absolutely love this product! It works perfectly and arrived fast.,5,2026-01-31
+REV1458,Books,Very disappointed. It looks cheap and doesn't work well.,2,2026-01-04
+REV1459,Home & Kitchen,Arrived on time. It works fine but the color is slightly different.,3,2026-01-23
+REV1460,Beauty,Terrible product! Broke down within the first week of use.,2,2026-03-29
+REV1461,Beauty,Great quality for the price. Highly recommend to everyone.,5,2026-03-17
+REV1462,Beauty,Absolutely love this product! It works perfectly and arrived fast.,5,2026-04-03
+REV1463,Electronics,Best purchase I have made this year. Extremely satisfied.,5,2026-02-04
+REV1464,Home & Kitchen,Great quality for the price. Highly recommend to everyone.,4,2026-03-13
+REV1465,Home & Kitchen,"Very good product, easy to use and looks amazing.",4,2026-01-03
+REV1466,Home & Kitchen,Worst customer service and awful product performance.,1,2026-03-07
+REV1467,Beauty,Worst customer service and awful product performance.,2,2026-01-25
+REV1468,Beauty,Best purchase I have made this year. Extremely satisfied.,5,2026-02-06
+REV1469,Clothing,Great quality for the price. Highly recommend to everyone.,4,2026-02-17
+REV1470,Clothing,Very disappointed. It looks cheap and doesn't work well.,1,2026-01-21
+REV1471,Beauty,Worst customer service and awful product performance.,2,2026-01-25
+REV1472,Books,"Very good product, easy to use and looks amazing.",5,2026-03-09
+REV1473,Beauty,"Very good product, easy to use and looks amazing.",5,2026-02-03
+REV1474,Clothing,Excellent build quality and very durable. Five stars!,5,2026-02-21
+REV1475,Beauty,"Poor quality, completely waste of money. Do not buy.",2,2026-02-04
+REV1476,Clothing,"It is okay, does the job but nothing extraordinary.",3,2026-01-02
+REV1477,Beauty,Excellent build quality and very durable. Five stars!,4,2026-03-30
+REV1478,Clothing,Absolutely love this product! It works perfectly and arrived fast.,5,2026-01-13
+REV1479,Home & Kitchen,Best purchase I have made this year. Extremely satisfied.,5,2026-02-25
+REV1480,Clothing,Absolutely love this product! It works perfectly and arrived fast.,4,2026-01-07
+REV1481,Clothing,Excellent build quality and very durable. Five stars!,5,2026-02-16
+REV1482,Beauty,Best purchase I have made this year. Extremely satisfied.,4,2026-01-21
+REV1483,Electronics,Average quality. Decent product for a standard price.,3,2026-01-15
+REV1484,Home & Kitchen,Absolutely love this product! It works perfectly and arrived fast.,5,2026-02-11
+REV1485,Home & Kitchen,Great quality for the price. Highly recommend to everyone.,5,2026-03-09
+REV1486,Books,"Poor quality, completely waste of money. Do not buy.",2,2026-02-08
+REV1487,Electronics,Great quality for the price. Highly recommend to everyone.,5,2026-02-05
+REV1488,Electronics,Absolutely love this product! It works perfectly and arrived fast.,4,2026-03-10
+REV1489,Books,Defective item. Stopped working suddenly and smells like smoke.,2,2026-02-02
+REV1490,Electronics,Excellent build quality and very durable. Five stars!,5,2026-02-06
+REV1491,Clothing,Great quality for the price. Highly recommend to everyone.,5,2026-01-11
+REV1492,Electronics,Absolutely love this product! It works perfectly and arrived fast.,5,2026-02-26
+REV1493,Home & Kitchen,"Very good product, easy to use and looks amazing.",5,2026-01-07
+REV1494,Home & Kitchen,Absolutely love this product! It works perfectly and arrived fast.,4,2026-02-08
+REV1495,Electronics,Best purchase I have made this year. Extremely satisfied.,5,2026-01-24
+REV1496,Books,"Very good product, easy to use and looks amazing.",4,2026-02-11
+REV1497,Clothing,Best purchase I have made this year. Extremely satisfied.,5,2026-04-07
+REV1498,Books,Excellent build quality and very durable. Five stars!,4,2026-04-07
+REV1499,Electronics,Absolutely love this product! It works perfectly and arrived fast.,4,2026-01-13
+REV1500,Clothing,Best purchase I have made this year. Extremely satisfied.,5,2026-01-05
+REV1501,Books,Great quality for the price. Highly recommend to everyone.,4,2026-01-08
+REV1502,Books,Excellent build quality and very durable. Five stars!,4,2026-02-27
+REV1503,Home & Kitchen,Terrible product! Broke down within the first week of use.,1,2026-01-02
+REV1504,Books,"Not bad, but I expected a few more features.",3,2026-01-30
+REV1505,Clothing,"Very good product, easy to use and looks amazing.",5,2026-03-10
+REV1506,Beauty,Average quality. Decent product for a standard price.,3,2026-02-24
+REV1507,Electronics,Terrible product! Broke down within the first week of use.,2,2026-01-12
+REV1508,Clothing,Defective item. Stopped working suddenly and smells like smoke.,1,2026-01-03
+REV1509,Clothing,Worst customer service and awful product performance.,1,2026-01-05
+REV1510,Clothing,"Very good product, easy to use and looks amazing.",5,2026-01-30
+REV1511,Clothing,Absolutely love this product! It works perfectly and arrived fast.,4,2026-03-23
+REV1512,Beauty,Worst customer service and awful product performance.,2,2026-02-07
+REV1513,Home & Kitchen,Absolutely love this product! It works perfectly and arrived fast.,5,2026-02-05
+REV1514,Home & Kitchen,Great quality for the price. Highly recommend to everyone.,5,2026-03-26
+REV1515,Books,Excellent build quality and very durable. Five stars!,5,2026-03-06
+REV1516,Books,Great quality for the price. Highly recommend to everyone.,5,2026-01-23
+REV1517,Clothing,Very disappointed. It looks cheap and doesn't work well.,2,2026-01-06
+REV1518,Books,"Very good product, easy to use and looks amazing.",4,2026-03-01
+REV1519,Clothing,Great quality for the price. Highly recommend to everyone.,5,2026-02-18
+REV1520,Home & Kitchen,Great quality for the price. Highly recommend to everyone.,4,2026-01-30
+REV1521,Books,"It is okay, does the job but nothing extraordinary.",3,2026-02-21
+REV1522,Beauty,Great quality for the price. Highly recommend to everyone.,5,2026-04-01
+REV1523,Books,Great quality for the price. Highly recommend to everyone.,5,2026-01-20
+REV1524,Home & Kitchen,Defective item. Stopped working suddenly and smells like smoke.,2,2026-01-25
+REV1525,Electronics,Terrible product! Broke down within the first week of use.,1,2026-01-14
+REV1526,Beauty,Absolutely love this product! It works perfectly and arrived fast.,5,2026-04-09
+REV1527,Electronics,Decent item. Shipping took a little longer than expected.,3,2026-04-08
+REV1528,Home & Kitchen,Best purchase I have made this year. Extremely satisfied.,4,2026-03-20
+REV1529,Beauty,Best purchase I have made this year. Extremely satisfied.,4,2026-02-01
+REV1530,Beauty,"Poor quality, completely waste of money. Do not buy.",1,2026-01-20
+REV1531,Beauty,"Very good product, easy to use and looks amazing.",5,2026-01-06
+REV1532,Books,Excellent build quality and very durable. Five stars!,4,2026-03-01
+REV1533,Books,Great quality for the price. Highly recommend to everyone.,4,2026-02-03
+REV1534,Electronics,Great quality for the price. Highly recommend to everyone.,5,2026-01-11
+REV1535,Beauty,Absolutely love this product! It works perfectly and arrived fast.,4,2026-03-20
+REV1536,Books,Absolutely love this product! It works perfectly and arrived fast.,5,2026-01-21
+REV1537,Clothing,Best purchase I have made this year. Extremely satisfied.,5,2026-01-07
+REV1538,Electronics,Absolutely love this product! It works perfectly and arrived fast.,4,2026-02-09
+REV1539,Beauty,"Very good product, easy to use and looks amazing.",4,2026-02-21
+REV1540,Clothing,Average quality. Decent product for a standard price.,3,2026-02-07
+REV1541,Beauty,Defective item. Stopped working suddenly and smells like smoke.,2,2026-03-03
+REV1542,Books,"Very good product, easy to use and looks amazing.",5,2026-04-02
+REV1543,Beauty,Average quality. Decent product for a standard price.,3,2026-02-24
+REV1544,Books,"Very good product, easy to use and looks amazing.",4,2026-03-20
+REV1545,Home & Kitchen,Decent item. Shipping took a little longer than expected.,3,2026-02-08
+REV1546,Electronics,Great quality for the price. Highly recommend to everyone.,5,2026-03-31
+REV1547,Beauty,Defective item. Stopped working suddenly and smells like smoke.,1,2026-03-23
+REV1548,Beauty,Excellent build quality and very durable. Five stars!,5,2026-03-22
+REV1549,Electronics,"Very good product, easy to use and looks amazing.",4,2026-03-04
+REV1550,Clothing,Best purchase I have made this year. Extremely satisfied.,5,2026-01-26
+REV1551,Home & Kitchen,Excellent build quality and very durable. Five stars!,5,2026-03-23
+REV1552,Electronics,Great quality for the price. Highly recommend to everyone.,4,2026-01-29
+REV1553,Beauty,Terrible product! Broke down within the first week of use.,1,2026-03-05
+REV1554,Electronics,Worst customer service and awful product performance.,1,2026-01-02
+REV1555,Beauty,Best purchase I have made this year. Extremely satisfied.,5,2026-02-27
+REV1556,Beauty,Very disappointed. It looks cheap and doesn't work well.,2,2026-02-03
+REV1557,Electronics,"Very good product, easy to use and looks amazing.",4,2026-03-01
+REV1558,Books,Absolutely love this product! It works perfectly and arrived fast.,5,2026-02-13
+REV1559,Beauty,Absolutely love this product! It works perfectly and arrived fast.,5,2026-03-13
+REV1560,Books,Arrived on time. It works fine but the color is slightly different.,3,2026-02-20
+REV1561,Electronics,"Poor quality, completely waste of money. Do not buy.",1,2026-01-21
+REV1562,Clothing,Excellent build quality and very durable. Five stars!,5,2026-01-15
+REV1563,Books,"Very good product, easy to use and looks amazing.",5,2026-02-27
+REV1564,Beauty,Average quality. Decent product for a standard price.,3,2026-04-06
+REV1565,Clothing,Terrible product! Broke down within the first week of use.,2,2026-01-08
+REV1566,Electronics,Excellent build quality and very durable. Five stars!,5,2026-02-19
+REV1567,Electronics,Absolutely love this product! It works perfectly and arrived fast.,5,2026-03-09
+REV1568,Electronics,"Poor quality, completely waste of money. Do not buy.",1,2026-03-03
+REV1569,Home & Kitchen,Arrived on time. It works fine but the color is slightly different.,3,2026-01-12
+REV1570,Home & Kitchen,Best purchase I have made this year. Extremely satisfied.,4,2026-02-22
+REV1571,Home & Kitchen,Absolutely love this product! It works perfectly and arrived fast.,5,2026-01-15
+REV1572,Home & Kitchen,Excellent build quality and very durable. Five stars!,5,2026-01-25
+REV1573,Clothing,Best purchase I have made this year. Extremely satisfied.,5,2026-01-22
+REV1574,Clothing,Excellent build quality and very durable. Five stars!,5,2026-02-01
+REV1575,Electronics,Great quality for the price. Highly recommend to everyone.,4,2026-04-09
+REV1576,Electronics,Great quality for the price. Highly recommend to everyone.,5,2026-02-16
+REV1577,Beauty,"Not bad, but I expected a few more features.",3,2026-01-21
+REV1578,Books,Excellent build quality and very durable. Five stars!,5,2026-01-22
+REV1579,Electronics,Defective item. Stopped working suddenly and smells like smoke.,1,2026-01-29
+REV1580,Home & Kitchen,Best purchase I have made this year. Extremely satisfied.,5,2026-03-26
+REV1581,Books,Very disappointed. It looks cheap and doesn't work well.,1,2026-03-20
+REV1582,Clothing,Decent item. Shipping took a little longer than expected.,3,2026-02-12
+REV1583,Beauty,Arrived on time. It works fine but the color is slightly different.,3,2026-01-03
+REV1584,Beauty,"Very good product, easy to use and looks amazing.",5,2026-01-25
+REV1585,Home & Kitchen,Absolutely love this product! It works perfectly and arrived fast.,4,2026-03-13
+REV1586,Clothing,"Not bad, but I expected a few more features.",3,2026-03-06
+REV1587,Books,Excellent build quality and very durable. Five stars!,4,2026-04-08
+REV1588,Electronics,Excellent build quality and very durable. Five stars!,4,2026-02-15
+REV1589,Books,"It is okay, does the job but nothing extraordinary.",3,2026-01-13
+REV1590,Clothing,Great quality for the price. Highly recommend to everyone.,4,2026-03-31
+REV1591,Clothing,"It is okay, does the job but nothing extraordinary.",3,2026-01-14
+REV1592,Home & Kitchen,Arrived on time. It works fine but the color is slightly different.,3,2026-01-20
+REV1593,Books,Very disappointed. It looks cheap and doesn't work well.,2,2026-03-11
+REV1594,Beauty,Best purchase I have made this year. Extremely satisfied.,5,2026-01-04
+REV1595,Home & Kitchen,"Poor quality, completely waste of money. Do not buy.",2,2026-04-09
+REV1596,Beauty,Decent item. Shipping took a little longer than expected.,3,2026-02-23
+REV1597,Home & Kitchen,Best purchase I have made this year. Extremely satisfied.,4,2026-01-04
+REV1598,Electronics,Best purchase I have made this year. Extremely satisfied.,5,2026-01-17
+REV1599,Beauty,"Very good product, easy to use and looks amazing.",4,2026-03-29
+REV1600,Home & Kitchen,Great quality for the price. Highly recommend to everyone.,4,2026-01-04
+REV1601,Home & Kitchen,Best purchase I have made this year. Extremely satisfied.,4,2026-03-01
+REV1602,Books,"Very good product, easy to use and looks amazing.",4,2026-03-24
+REV1603,Clothing,"Not bad, but I expected a few more features.",3,2026-01-31
+REV1604,Books,Absolutely love this product! It works perfectly and arrived fast.,4,2026-04-10
+REV1605,Electronics,Excellent build quality and very durable. Five stars!,5,2026-04-02
+REV1606,Books,"It is okay, does the job but nothing extraordinary.",3,2026-02-14
+REV1607,Electronics,Excellent build quality and very durable. Five stars!,4,2026-01-20
+REV1608,Clothing,Great quality for the price. Highly recommend to everyone.,5,2026-01-09
+REV1609,Beauty,Great quality for the price. Highly recommend to everyone.,5,2026-03-02
+REV1610,Home & Kitchen,"Very good product, easy to use and looks amazing.",5,2026-04-04
+REV1611,Electronics,Defective item. Stopped working suddenly and smells like smoke.,1,2026-02-20
+REV1612,Books,Great quality for the price. Highly recommend to everyone.,5,2026-02-15
+REV1613,Books,"Very good product, easy to use and looks amazing.",5,2026-03-05
+REV1614,Clothing,Defective item. Stopped working suddenly and smells like smoke.,2,2026-03-15
+REV1615,Clothing,Great quality for the price. Highly recommend to everyone.,5,2026-01-04
+REV1616,Books,Best purchase I have made this year. Extremely satisfied.,4,2026-02-26
+REV1617,Electronics,Best purchase I have made this year. Extremely satisfied.,5,2026-03-01
+REV1618,Clothing,Absolutely love this product! It works perfectly and arrived fast.,5,2026-03-25
+REV1619,Clothing,Best purchase I have made this year. Extremely satisfied.,5,2026-01-24
+REV1620,Home & Kitchen,Excellent build quality and very durable. Five stars!,5,2026-04-02
+REV1621,Clothing,Average quality. Decent product for a standard price.,3,2026-01-10
+REV1622,Electronics,"It is okay, does the job but nothing extraordinary.",3,2026-02-13
+REV1623,Beauty,"Poor quality, completely waste of money. Do not buy.",2,2026-03-25
+REV1624,Home & Kitchen,Best purchase I have made this year. Extremely satisfied.,4,2026-01-21
+REV1625,Home & Kitchen,Great quality for the price. Highly recommend to everyone.,4,2026-01-07
+REV1626,Books,Defective item. Stopped working suddenly and smells like smoke.,1,2026-01-15
+REV1627,Home & Kitchen,Terrible product! Broke down within the first week of use.,2,2026-01-14
+REV1628,Beauty,Defective item. Stopped working suddenly and smells like smoke.,1,2026-03-23
+REV1629,Books,"It is okay, does the job but nothing extraordinary.",3,2026-02-06
+REV1630,Books,Best purchase I have made this year. Extremely satisfied.,5,2026-03-26
+REV1631,Electronics,Great quality for the price. Highly recommend to everyone.,5,2026-02-02
+REV1632,Beauty,Absolutely love this product! It works perfectly and arrived fast.,5,2026-03-12
+REV1633,Electronics,"Poor quality, completely waste of money. Do not buy.",1,2026-03-02
+REV1634,Clothing,"It is okay, does the job but nothing extraordinary.",3,2026-02-10
+REV1635,Electronics,Great quality for the price. Highly recommend to everyone.,4,2026-03-11
+REV1636,Electronics,Great quality for the price. Highly recommend to everyone.,4,2026-01-05
+REV1637,Electronics,Arrived on time. It works fine but the color is slightly different.,3,2026-04-08
+REV1638,Beauty,"Not bad, but I expected a few more features.",3,2026-03-17
+REV1639,Books,Excellent build quality and very durable. Five stars!,4,2026-03-05
+REV1640,Electronics,"Very good product, easy to use and looks amazing.",5,2026-01-07
+REV1641,Clothing,Best purchase I have made this year. Extremely satisfied.,4,2026-03-09
+REV1642,Beauty,Arrived on time. It works fine but the color is slightly different.,3,2026-04-02
+REV1643,Beauty,Best purchase I have made this year. Extremely satisfied.,4,2026-02-27
+REV1644,Home & Kitchen,Absolutely love this product! It works perfectly and arrived fast.,4,2026-03-07
+REV1645,Books,"Poor quality, completely waste of money. Do not buy.",1,2026-04-07
+REV1646,Clothing,"Not bad, but I expected a few more features.",3,2026-02-08
+REV1647,Electronics,Excellent build quality and very durable. Five stars!,5,2026-02-12
+REV1648,Beauty,"Poor quality, completely waste of money. Do not buy.",1,2026-01-12
+REV1649,Clothing,Decent item. Shipping took a little longer than expected.,3,2026-02-05
+REV1650,Beauty,Great quality for the price. Highly recommend to everyone.,5,2026-01-09
+REV1651,Home & Kitchen,Best purchase I have made this year. Extremely satisfied.,4,2026-03-11
+REV1652,Home & Kitchen,"Very good product, easy to use and looks amazing.",5,2026-01-03
+REV1653,Books,Terrible product! Broke down within the first week of use.,2,2026-02-09
+REV1654,Clothing,"Very good product, easy to use and looks amazing.",5,2026-01-08
+REV1655,Clothing,Very disappointed. It looks cheap and doesn't work well.,2,2026-01-04
+REV1656,Electronics,Terrible product! Broke down within the first week of use.,2,2026-02-15
+REV1657,Beauty,Defective item. Stopped working suddenly and smells like smoke.,1,2026-01-21
+REV1658,Home & Kitchen,Excellent build quality and very durable. Five stars!,5,2026-04-05
+REV1659,Books,"It is okay, does the job but nothing extraordinary.",3,2026-01-03
+REV1660,Clothing,Average quality. Decent product for a standard price.,3,2026-02-03
+REV1661,Beauty,Defective item. Stopped working suddenly and smells like smoke.,1,2026-04-02
+REV1662,Electronics,Very disappointed. It looks cheap and doesn't work well.,2,2026-02-19
+REV1663,Clothing,Great quality for the price. Highly recommend to everyone.,5,2026-01-11
+REV1664,Clothing,Great quality for the price. Highly recommend to everyone.,4,2026-03-26
+REV1665,Books,"Poor quality, completely waste of money. Do not buy.",2,2026-01-30
+REV1666,Beauty,Absolutely love this product! It works perfectly and arrived fast.,5,2026-03-31
+REV1667,Beauty,Absolutely love this product! It works perfectly and arrived fast.,4,2026-02-03
+REV1668,Books,Excellent build quality and very durable. Five stars!,4,2026-02-27
+REV1669,Electronics,Absolutely love this product! It works perfectly and arrived fast.,4,2026-01-22
+REV1670,Beauty,Very disappointed. It looks cheap and doesn't work well.,2,2026-04-04
+REV1671,Books,Great quality for the price. Highly recommend to everyone.,5,2026-01-16
+REV1672,Home & Kitchen,Absolutely love this product! It works perfectly and arrived fast.,5,2026-01-28
+REV1673,Clothing,Excellent build quality and very durable. Five stars!,5,2026-03-13
+REV1674,Clothing,Defective item. Stopped working suddenly and smells like smoke.,2,2026-02-16
+REV1675,Books,"Not bad, but I expected a few more features.",3,2026-02-22
+REV1676,Clothing,Terrible product! Broke down within the first week of use.,2,2026-02-08
+REV1677,Books,Great quality for the price. Highly recommend to everyone.,5,2026-03-20
+REV1678,Books,Very disappointed. It looks cheap and doesn't work well.,1,2026-04-01
+REV1679,Books,Best purchase I have made this year. Extremely satisfied.,5,2026-02-15
+REV1680,Beauty,Excellent build quality and very durable. Five stars!,4,2026-02-04
+REV1681,Books,Great quality for the price. Highly recommend to everyone.,4,2026-01-25
+REV1682,Electronics,Excellent build quality and very durable. Five stars!,5,2026-02-20
+REV1683,Home & Kitchen,"Not bad, but I expected a few more features.",3,2026-01-28
+REV1684,Beauty,Terrible product! Broke down within the first week of use.,1,2026-03-04
+REV1685,Books,Best purchase I have made this year. Extremely satisfied.,4,2026-01-19
+REV1686,Beauty,Absolutely love this product! It works perfectly and arrived fast.,4,2026-02-09
+REV1687,Electronics,Absolutely love this product! It works perfectly and arrived fast.,5,2026-02-21
+REV1688,Books,Absolutely love this product! It works perfectly and arrived fast.,5,2026-02-28
+REV1689,Clothing,Great quality for the price. Highly recommend to everyone.,5,2026-04-02
+REV1690,Electronics,Absolutely love this product! It works perfectly and arrived fast.,5,2026-03-27
+REV1691,Beauty,Worst customer service and awful product performance.,2,2026-02-17
+REV1692,Books,"Very good product, easy to use and looks amazing.",5,2026-02-19
+REV1693,Beauty,"Very good product, easy to use and looks amazing.",5,2026-01-20
+REV1694,Books,"Very good product, easy to use and looks amazing.",4,2026-03-14
+REV1695,Electronics,Average quality. Decent product for a standard price.,3,2026-03-22
+REV1696,Electronics,Best purchase I have made this year. Extremely satisfied.,5,2026-03-28
+REV1697,Clothing,Absolutely love this product! It works perfectly and arrived fast.,4,2026-01-15
+REV1698,Books,Defective item. Stopped working suddenly and smells like smoke.,2,2026-04-03
+REV1699,Books,Excellent build quality and very durable. Five stars!,4,2026-01-29
+REV1700,Clothing,"Not bad, but I expected a few more features.",3,2026-04-02
+REV1701,Clothing,Excellent build quality and very durable. Five stars!,5,2026-02-14
+REV1702,Clothing,Very disappointed. It looks cheap and doesn't work well.,1,2026-02-03
+REV1703,Electronics,Absolutely love this product! It works perfectly and arrived fast.,4,2026-03-28
+REV1704,Home & Kitchen,Great quality for the price. Highly recommend to everyone.,5,2026-01-12
+REV1705,Books,Absolutely love this product! It works perfectly and arrived fast.,5,2026-03-06
+REV1706,Beauty,Excellent build quality and very durable. Five stars!,4,2026-04-09
+REV1707,Beauty,"Very good product, easy to use and looks amazing.",4,2026-02-18
+REV1708,Beauty,Absolutely love this product! It works perfectly and arrived fast.,5,2026-02-15
+REV1709,Books,"Poor quality, completely waste of money. Do not buy.",2,2026-04-07
+REV1710,Beauty,Great quality for the price. Highly recommend to everyone.,4,2026-03-05
+REV1711,Books,"Very good product, easy to use and looks amazing.",5,2026-01-09
+REV1712,Electronics,"Very good product, easy to use and looks amazing.",4,2026-03-29
+REV1713,Books,Terrible product! Broke down within the first week of use.,2,2026-02-24
+REV1714,Beauty,Arrived on time. It works fine but the color is slightly different.,3,2026-01-19
+REV1715,Beauty,Terrible product! Broke down within the first week of use.,1,2026-02-14
+REV1716,Clothing,Decent item. Shipping took a little longer than expected.,3,2026-03-13
+REV1717,Beauty,Absolutely love this product! It works perfectly and arrived fast.,5,2026-03-02
+REV1718,Beauty,Average quality. Decent product for a standard price.,3,2026-04-02
+REV1719,Beauty,"Very good product, easy to use and looks amazing.",5,2026-04-01
+REV1720,Electronics,Great quality for the price. Highly recommend to everyone.,4,2026-03-23
+REV1721,Home & Kitchen,"Not bad, but I expected a few more features.",3,2026-02-02
+REV1722,Home & Kitchen,Best purchase I have made this year. Extremely satisfied.,5,2026-01-28
+REV1723,Electronics,Absolutely love this product! It works perfectly and arrived fast.,5,2026-01-15
+REV1724,Home & Kitchen,Average quality. Decent product for a standard price.,3,2026-03-15
+REV1725,Books,Great quality for the price. Highly recommend to everyone.,4,2026-01-10
+REV1726,Books,Worst customer service and awful product performance.,1,2026-02-08
+REV1727,Books,Decent item. Shipping took a little longer than expected.,3,2026-01-27
+REV1728,Home & Kitchen,Great quality for the price. Highly recommend to everyone.,4,2026-01-03
+REV1729,Electronics,Arrived on time. It works fine but the color is slightly different.,3,2026-01-12
+REV1730,Books,Great quality for the price. Highly recommend to everyone.,4,2026-02-14
+REV1731,Beauty,Absolutely love this product! It works perfectly and arrived fast.,5,2026-02-18
+REV1732,Electronics,Excellent build quality and very durable. Five stars!,5,2026-01-21
+REV1733,Home & Kitchen,Absolutely love this product! It works perfectly and arrived fast.,4,2026-02-14
+REV1734,Beauty,Worst customer service and awful product performance.,2,2026-01-30
+REV1735,Clothing,Arrived on time. It works fine but the color is slightly different.,3,2026-03-08
+REV1736,Clothing,Excellent build quality and very durable. Five stars!,4,2026-02-10
+REV1737,Home & Kitchen,Best purchase I have made this year. Extremely satisfied.,5,2026-04-10
+REV1738,Electronics,Best purchase I have made this year. Extremely satisfied.,4,2026-02-03
+REV1739,Beauty,Absolutely love this product! It works perfectly and arrived fast.,4,2026-02-06
+REV1740,Electronics,Defective item. Stopped working suddenly and smells like smoke.,1,2026-01-19
+REV1741,Home & Kitchen,Excellent build quality and very durable. Five stars!,4,2026-04-02
+REV1742,Books,Excellent build quality and very durable. Five stars!,5,2026-04-01
+REV1743,Electronics,"Very good product, easy to use and looks amazing.",5,2026-03-05
+REV1744,Home & Kitchen,Worst customer service and awful product performance.,2,2026-02-25
+REV1745,Electronics,"Very good product, easy to use and looks amazing.",5,2026-02-19
+REV1746,Books,Best purchase I have made this year. Extremely satisfied.,4,2026-02-14
+REV1747,Home & Kitchen,Excellent build quality and very durable. Five stars!,5,2026-03-05
+REV1748,Home & Kitchen,Excellent build quality and very durable. Five stars!,5,2026-01-06
+REV1749,Beauty,Great quality for the price. Highly recommend to everyone.,4,2026-01-30
+REV1750,Beauty,"Poor quality, completely waste of money. Do not buy.",2,2026-02-06
+REV1751,Clothing,Best purchase I have made this year. Extremely satisfied.,5,2026-03-28
+REV1752,Home & Kitchen,Defective item. Stopped working suddenly and smells like smoke.,2,2026-01-29
+REV1753,Books,Defective item. Stopped working suddenly and smells like smoke.,1,2026-01-17
+REV1754,Clothing,Defective item. Stopped working suddenly and smells like smoke.,1,2026-02-18
+REV1755,Home & Kitchen,Excellent build quality and very durable. Five stars!,5,2026-02-22
+REV1756,Books,"Very good product, easy to use and looks amazing.",5,2026-04-08
+REV1757,Books,Best purchase I have made this year. Extremely satisfied.,5,2026-03-26
+REV1758,Beauty,Very disappointed. It looks cheap and doesn't work well.,1,2026-03-09
+REV1759,Electronics,"Very good product, easy to use and looks amazing.",4,2026-01-24
+REV1760,Books,Excellent build quality and very durable. Five stars!,5,2026-04-08
+REV1761,Clothing,Excellent build quality and very durable. Five stars!,4,2026-01-17
+REV1762,Clothing,Absolutely love this product! It works perfectly and arrived fast.,5,2026-03-27
+REV1763,Home & Kitchen,Best purchase I have made this year. Extremely satisfied.,4,2026-03-26
+REV1764,Beauty,Excellent build quality and very durable. Five stars!,4,2026-02-05
+REV1765,Books,Defective item. Stopped working suddenly and smells like smoke.,1,2026-01-11
+REV1766,Clothing,Best purchase I have made this year. Extremely satisfied.,5,2026-01-11
+REV1767,Beauty,"It is okay, does the job but nothing extraordinary.",3,2026-01-20
+REV1768,Home & Kitchen,Very disappointed. It looks cheap and doesn't work well.,1,2026-01-17
+REV1769,Books,Great quality for the price. Highly recommend to everyone.,4,2026-02-21
+REV1770,Clothing,Excellent build quality and very durable. Five stars!,5,2026-02-02
+REV1771,Books,Very disappointed. It looks cheap and doesn't work well.,1,2026-03-22
+REV1772,Beauty,Worst customer service and awful product performance.,1,2026-03-23
+REV1773,Books,"Very good product, easy to use and looks amazing.",4,2026-01-04
+REV1774,Books,Best purchase I have made this year. Extremely satisfied.,5,2026-03-14
+REV1775,Beauty,Excellent build quality and very durable. Five stars!,4,2026-04-07
+REV1776,Books,"Very good product, easy to use and looks amazing.",4,2026-01-13
+REV1777,Home & Kitchen,Excellent build quality and very durable. Five stars!,4,2026-04-03
+REV1778,Books,Decent item. Shipping took a little longer than expected.,3,2026-02-11
+REV1779,Clothing,Very disappointed. It looks cheap and doesn't work well.,2,2026-01-24
+REV1780,Electronics,Arrived on time. It works fine but the color is slightly different.,3,2026-02-04
+REV1781,Home & Kitchen,Arrived on time. It works fine but the color is slightly different.,3,2026-03-12
+REV1782,Electronics,Absolutely love this product! It works perfectly and arrived fast.,5,2026-02-06
+REV1783,Beauty,"Very good product, easy to use and looks amazing.",5,2026-01-08
+REV1784,Clothing,"Not bad, but I expected a few more features.",3,2026-01-01
+REV1785,Books,Absolutely love this product! It works perfectly and arrived fast.,4,2026-01-23
+REV1786,Home & Kitchen,Excellent build quality and very durable. Five stars!,5,2026-01-04
+REV1787,Books,Best purchase I have made this year. Extremely satisfied.,4,2026-01-14
+REV1788,Beauty,Defective item. Stopped working suddenly and smells like smoke.,1,2026-02-03
+REV1789,Beauty,Great quality for the price. Highly recommend to everyone.,5,2026-01-16
+REV1790,Electronics,Best purchase I have made this year. Extremely satisfied.,4,2026-01-16
+REV1791,Home & Kitchen,Best purchase I have made this year. Extremely satisfied.,5,2026-01-13
+REV1792,Home & Kitchen,Excellent build quality and very durable. Five stars!,5,2026-01-08
+REV1793,Beauty,Absolutely love this product! It works perfectly and arrived fast.,4,2026-02-08
+REV1794,Electronics,"Very good product, easy to use and looks amazing.",4,2026-02-22
+REV1795,Beauty,Absolutely love this product! It works perfectly and arrived fast.,5,2026-01-19
+REV1796,Electronics,Great quality for the price. Highly recommend to everyone.,5,2026-03-22
+REV1797,Home & Kitchen,Worst customer service and awful product performance.,2,2026-02-23
+REV1798,Clothing,Average quality. Decent product for a standard price.,3,2026-01-14
+REV1799,Clothing,Best purchase I have made this year. Extremely satisfied.,5,2026-02-22
+REV1800,Beauty,"Poor quality, completely waste of money. Do not buy.",1,2026-01-08
+REV1801,Clothing,Great quality for the price. Highly recommend to everyone.,4,2026-03-19
+REV1802,Home & Kitchen,Terrible product! Broke down within the first week of use.,2,2026-03-16
+REV1803,Clothing,Absolutely love this product! It works perfectly and arrived fast.,4,2026-02-26
+REV1804,Home & Kitchen,"It is okay, does the job but nothing extraordinary.",3,2026-01-18
+REV1805,Home & Kitchen,"Very good product, easy to use and looks amazing.",4,2026-01-06
+REV1806,Clothing,"Not bad, but I expected a few more features.",3,2026-01-29
+REV1807,Books,Terrible product! Broke down within the first week of use.,2,2026-01-19
+REV1808,Books,Worst customer service and awful product performance.,2,2026-03-09
+REV1809,Home & Kitchen,Very disappointed. It looks cheap and doesn't work well.,2,2026-01-13
+REV1810,Electronics,Best purchase I have made this year. Extremely satisfied.,5,2026-02-25
+REV1811,Books,Great quality for the price. Highly recommend to everyone.,5,2026-02-27
+REV1812,Beauty,Absolutely love this product! It works perfectly and arrived fast.,5,2026-04-01
+REV1813,Home & Kitchen,"Very good product, easy to use and looks amazing.",5,2026-03-26
+REV1814,Books,"Not bad, but I expected a few more features.",3,2026-02-02
+REV1815,Books,Terrible product! Broke down within the first week of use.,1,2026-02-16
+REV1816,Electronics,Excellent build quality and very durable. Five stars!,5,2026-03-24
+REV1817,Clothing,Defective item. Stopped working suddenly and smells like smoke.,1,2026-01-17
+REV1818,Clothing,"Poor quality, completely waste of money. Do not buy.",2,2026-04-09
+REV1819,Books,Absolutely love this product! It works perfectly and arrived fast.,5,2026-03-12
+REV1820,Beauty,Best purchase I have made this year. Extremely satisfied.,4,2026-01-13
+REV1821,Home & Kitchen,Excellent build quality and very durable. Five stars!,5,2026-03-14
+REV1822,Electronics,Decent item. Shipping took a little longer than expected.,3,2026-03-28
+REV1823,Beauty,Best purchase I have made this year. Extremely satisfied.,5,2026-03-29
+REV1824,Home & Kitchen,"Not bad, but I expected a few more features.",3,2026-03-11
+REV1825,Clothing,Absolutely love this product! It works perfectly and arrived fast.,5,2026-02-23
+REV1826,Clothing,"Very good product, easy to use and looks amazing.",5,2026-04-09
+REV1827,Electronics,"Poor quality, completely waste of money. Do not buy.",2,2026-02-23
+REV1828,Beauty,Great quality for the price. Highly recommend to everyone.,5,2026-02-22
+REV1829,Beauty,Great quality for the price. Highly recommend to everyone.,5,2026-01-24
+REV1830,Electronics,Excellent build quality and very durable. Five stars!,5,2026-01-10
+REV1831,Electronics,"Not bad, but I expected a few more features.",3,2026-01-17
+REV1832,Clothing,Absolutely love this product! It works perfectly and arrived fast.,5,2026-02-12
+REV1833,Clothing,Absolutely love this product! It works perfectly and arrived fast.,5,2026-03-31
+REV1834,Clothing,Absolutely love this product! It works perfectly and arrived fast.,4,2026-01-16
+REV1835,Clothing,Defective item. Stopped working suddenly and smells like smoke.,1,2026-01-27
+REV1836,Home & Kitchen,"It is okay, does the job but nothing extraordinary.",3,2026-04-04
+REV1837,Home & Kitchen,"Very good product, easy to use and looks amazing.",5,2026-01-07
+REV1838,Electronics,"Not bad, but I expected a few more features.",3,2026-02-27
+REV1839,Electronics,Excellent build quality and very durable. Five stars!,5,2026-01-16
+REV1840,Beauty,Best purchase I have made this year. Extremely satisfied.,4,2026-01-07
+REV1841,Books,Absolutely love this product! It works perfectly and arrived fast.,5,2026-03-16
+REV1842,Electronics,Excellent build quality and very durable. Five stars!,5,2026-02-14
+REV1843,Clothing,Terrible product! Broke down within the first week of use.,2,2026-01-29
+REV1844,Beauty,"Very good product, easy to use and looks amazing.",5,2026-01-28
+REV1845,Clothing,Best purchase I have made this year. Extremely satisfied.,4,2026-03-31
+REV1846,Home & Kitchen,Worst customer service and awful product performance.,1,2026-01-05
+REV1847,Home & Kitchen,Best purchase I have made this year. Extremely satisfied.,4,2026-02-01
+REV1848,Electronics,Best purchase I have made this year. Extremely satisfied.,5,2026-03-31
+REV1849,Home & Kitchen,"Poor quality, completely waste of money. Do not buy.",2,2026-01-25
+REV1850,Books,"Very good product, easy to use and looks amazing.",4,2026-01-11
+REV1851,Beauty,Best purchase I have made this year. Extremely satisfied.,4,2026-03-09
+REV1852,Books,Best purchase I have made this year. Extremely satisfied.,5,2026-02-18
+REV1853,Clothing,Absolutely love this product! It works perfectly and arrived fast.,4,2026-01-31
+REV1854,Home & Kitchen,"Not bad, but I expected a few more features.",3,2026-01-05
+REV1855,Clothing,Absolutely love this product! It works perfectly and arrived fast.,5,2026-02-23
+REV1856,Home & Kitchen,"Very good product, easy to use and looks amazing.",5,2026-04-08
+REV1857,Home & Kitchen,Average quality. Decent product for a standard price.,3,2026-03-10
+REV1858,Home & Kitchen,Excellent build quality and very durable. Five stars!,5,2026-04-05
+REV1859,Beauty,Absolutely love this product! It works perfectly and arrived fast.,4,2026-02-02
+REV1860,Books,"Not bad, but I expected a few more features.",3,2026-01-11
+REV1861,Clothing,Worst customer service and awful product performance.,1,2026-01-16
+REV1862,Books,Excellent build quality and very durable. Five stars!,4,2026-02-25
+REV1863,Home & Kitchen,Excellent build quality and very durable. Five stars!,4,2026-03-17
+REV1864,Beauty,Great quality for the price. Highly recommend to everyone.,4,2026-01-19
+REV1865,Home & Kitchen,Excellent build quality and very durable. Five stars!,5,2026-01-29
+REV1866,Beauty,Defective item. Stopped working suddenly and smells like smoke.,1,2026-02-12
+REV1867,Home & Kitchen,Defective item. Stopped working suddenly and smells like smoke.,1,2026-01-08
+REV1868,Home & Kitchen,Best purchase I have made this year. Extremely satisfied.,4,2026-04-06
+REV1869,Electronics,Excellent build quality and very durable. Five stars!,4,2026-03-22
+REV1870,Clothing,"Very good product, easy to use and looks amazing.",4,2026-03-27
+REV1871,Clothing,Best purchase I have made this year. Extremely satisfied.,5,2026-03-15
+REV1872,Beauty,Great quality for the price. Highly recommend to everyone.,5,2026-01-28
+REV1873,Books,Best purchase I have made this year. Extremely satisfied.,5,2026-02-11
+REV1874,Home & Kitchen,Excellent build quality and very durable. Five stars!,4,2026-02-17
+REV1875,Beauty,Excellent build quality and very durable. Five stars!,5,2026-04-03
+REV1876,Clothing,"Not bad, but I expected a few more features.",3,2026-01-10
+REV1877,Electronics,Great quality for the price. Highly recommend to everyone.,5,2026-01-27
+REV1878,Books,"Very good product, easy to use and looks amazing.",4,2026-03-30
+REV1879,Electronics,"Very good product, easy to use and looks amazing.",4,2026-01-20
+REV1880,Books,Great quality for the price. Highly recommend to everyone.,5,2026-04-01
+REV1881,Electronics,"Not bad, but I expected a few more features.",3,2026-04-03
+REV1882,Beauty,Absolutely love this product! It works perfectly and arrived fast.,5,2026-03-09
+REV1883,Home & Kitchen,Defective item. Stopped working suddenly and smells like smoke.,1,2026-01-26
+REV1884,Clothing,Excellent build quality and very durable. Five stars!,5,2026-01-10
+REV1885,Books,Average quality. Decent product for a standard price.,3,2026-01-05
+REV1886,Electronics,"Very good product, easy to use and looks amazing.",5,2026-04-08
+REV1887,Electronics,Very disappointed. It looks cheap and doesn't work well.,1,2026-03-10
+REV1888,Books,Great quality for the price. Highly recommend to everyone.,4,2026-03-17
+REV1889,Books,Great quality for the price. Highly recommend to everyone.,5,2026-03-01
+REV1890,Beauty,Great quality for the price. Highly recommend to everyone.,4,2026-01-04
+REV1891,Clothing,Absolutely love this product! It works perfectly and arrived fast.,4,2026-04-03
+REV1892,Books,Best purchase I have made this year. Extremely satisfied.,4,2026-02-15
+REV1893,Electronics,Excellent build quality and very durable. Five stars!,5,2026-01-15
+REV1894,Beauty,Excellent build quality and very durable. Five stars!,4,2026-01-24
+REV1895,Beauty,Average quality. Decent product for a standard price.,3,2026-04-03
+REV1896,Clothing,Absolutely love this product! It works perfectly and arrived fast.,5,2026-02-26
+REV1897,Beauty,"Very good product, easy to use and looks amazing.",5,2026-01-23
+REV1898,Beauty,Absolutely love this product! It works perfectly and arrived fast.,5,2026-02-22
+REV1899,Electronics,"Very good product, easy to use and looks amazing.",4,2026-03-01
+REV1900,Electronics,Defective item. Stopped working suddenly and smells like smoke.,1,2026-01-07
+REV1901,Beauty,Best purchase I have made this year. Extremely satisfied.,4,2026-02-20
+REV1902,Clothing,Absolutely love this product! It works perfectly and arrived fast.,5,2026-02-05
+REV1903,Beauty,Average quality. Decent product for a standard price.,3,2026-02-27
+REV1904,Beauty,Arrived on time. It works fine but the color is slightly different.,3,2026-01-27
+REV1905,Electronics,Best purchase I have made this year. Extremely satisfied.,5,2026-02-16
+REV1906,Beauty,Absolutely love this product! It works perfectly and arrived fast.,4,2026-03-13
+REV1907,Books,Great quality for the price. Highly recommend to everyone.,4,2026-02-11
+REV1908,Books,Absolutely love this product! It works perfectly and arrived fast.,5,2026-01-09
+REV1909,Books,Absolutely love this product! It works perfectly and arrived fast.,4,2026-03-27
+REV1910,Electronics,Absolutely love this product! It works perfectly and arrived fast.,4,2026-02-21
+REV1911,Books,"It is okay, does the job but nothing extraordinary.",3,2026-03-06
+REV1912,Books,Great quality for the price. Highly recommend to everyone.,5,2026-03-29
+REV1913,Books,"Poor quality, completely waste of money. Do not buy.",2,2026-01-23
+REV1914,Beauty,"Poor quality, completely waste of money. Do not buy.",2,2026-03-22
+REV1915,Books,"Very good product, easy to use and looks amazing.",5,2026-03-14
+REV1916,Clothing,Terrible product! Broke down within the first week of use.,1,2026-01-03
+REV1917,Electronics,Decent item. Shipping took a little longer than expected.,3,2026-02-16
+REV1918,Electronics,Best purchase I have made this year. Extremely satisfied.,5,2026-03-31
+REV1919,Clothing,Excellent build quality and very durable. Five stars!,5,2026-03-24
+REV1920,Clothing,Great quality for the price. Highly recommend to everyone.,5,2026-03-19
+REV1921,Electronics,Worst customer service and awful product performance.,1,2026-03-02
+REV1922,Books,Absolutely love this product! It works perfectly and arrived fast.,4,2026-01-06
+REV1923,Electronics,Defective item. Stopped working suddenly and smells like smoke.,1,2026-03-24
+REV1924,Electronics,"Very good product, easy to use and looks amazing.",5,2026-03-21
+REV1925,Books,Very disappointed. It looks cheap and doesn't work well.,1,2026-03-21
+REV1926,Books,Worst customer service and awful product performance.,2,2026-01-20
+REV1927,Clothing,Excellent build quality and very durable. Five stars!,5,2026-01-22
+REV1928,Electronics,Arrived on time. It works fine but the color is slightly different.,3,2026-01-07
+REV1929,Home & Kitchen,Very disappointed. It looks cheap and doesn't work well.,2,2026-03-24
+REV1930,Home & Kitchen,Best purchase I have made this year. Extremely satisfied.,5,2026-03-13
+REV1931,Electronics,Excellent build quality and very durable. Five stars!,4,2026-02-22
+REV1932,Beauty,Absolutely love this product! It works perfectly and arrived fast.,5,2026-01-17
+REV1933,Beauty,Decent item. Shipping took a little longer than expected.,3,2026-03-19
+REV1934,Books,Absolutely love this product! It works perfectly and arrived fast.,5,2026-02-19
+REV1935,Books,"Not bad, but I expected a few more features.",3,2026-03-07
+REV1936,Electronics,Excellent build quality and very durable. Five stars!,4,2026-02-23
+REV1937,Beauty,Great quality for the price. Highly recommend to everyone.,5,2026-01-29
+REV1938,Home & Kitchen,"Poor quality, completely waste of money. Do not buy.",1,2026-01-08
+REV1939,Beauty,"Poor quality, completely waste of money. Do not buy.",1,2026-03-07
+REV1940,Beauty,Defective item. Stopped working suddenly and smells like smoke.,1,2026-02-10
+REV1941,Home & Kitchen,"It is okay, does the job but nothing extraordinary.",3,2026-02-10
+REV1942,Books,Excellent build quality and very durable. Five stars!,4,2026-03-12
+REV1943,Books,Excellent build quality and very durable. Five stars!,5,2026-03-30
+REV1944,Home & Kitchen,Great quality for the price. Highly recommend to everyone.,5,2026-03-15
+REV1945,Books,"Very good product, easy to use and looks amazing.",4,2026-04-01
+REV1946,Clothing,Best purchase I have made this year. Extremely satisfied.,5,2026-02-23
+REV1947,Clothing,Great quality for the price. Highly recommend to everyone.,4,2026-04-09
+REV1948,Beauty,Excellent build quality and very durable. Five stars!,5,2026-03-08
+REV1949,Home & Kitchen,Absolutely love this product! It works perfectly and arrived fast.,4,2026-04-06
+REV1950,Books,"Very good product, easy to use and looks amazing.",5,2026-01-02
+REV1951,Clothing,Terrible product! Broke down within the first week of use.,1,2026-01-26
+REV1952,Home & Kitchen,Excellent build quality and very durable. Five stars!,4,2026-02-28
+REV1953,Beauty,Best purchase I have made this year. Extremely satisfied.,5,2026-01-22
+REV1954,Home & Kitchen,Absolutely love this product! It works perfectly and arrived fast.,5,2026-01-28
+REV1955,Electronics,Absolutely love this product! It works perfectly and arrived fast.,5,2026-01-07
+REV1956,Electronics,Great quality for the price. Highly recommend to everyone.,4,2026-01-01
+REV1957,Clothing,Average quality. Decent product for a standard price.,3,2026-02-15
+REV1958,Electronics,Great quality for the price. Highly recommend to everyone.,4,2026-01-27
+REV1959,Books,Terrible product! Broke down within the first week of use.,2,2026-03-26
+REV1960,Clothing,Defective item. Stopped working suddenly and smells like smoke.,2,2026-01-04
+REV1961,Books,Arrived on time. It works fine but the color is slightly different.,3,2026-01-26
+REV1962,Clothing,Great quality for the price. Highly recommend to everyone.,4,2026-02-10
+REV1963,Home & Kitchen,"It is okay, does the job but nothing extraordinary.",3,2026-02-09
+REV1964,Beauty,Worst customer service and awful product performance.,2,2026-04-06
+REV1965,Electronics,Excellent build quality and very durable. Five stars!,5,2026-03-10
+REV1966,Home & Kitchen,Great quality for the price. Highly recommend to everyone.,5,2026-03-02
+REV1967,Books,Excellent build quality and very durable. Five stars!,5,2026-02-02
+REV1968,Home & Kitchen,Great quality for the price. Highly recommend to everyone.,5,2026-01-10
+REV1969,Books,"Very good product, easy to use and looks amazing.",4,2026-03-04
+REV1970,Books,Excellent build quality and very durable. Five stars!,4,2026-03-06
+REV1971,Books,"It is okay, does the job but nothing extraordinary.",3,2026-03-22
+REV1972,Beauty,Absolutely love this product! It works perfectly and arrived fast.,4,2026-03-30
+REV1973,Clothing,"Very good product, easy to use and looks amazing.",5,2026-02-23
+REV1974,Electronics,"Very good product, easy to use and looks amazing.",5,2026-02-28
+REV1975,Home & Kitchen,Great quality for the price. Highly recommend to everyone.,4,2026-03-01
+REV1976,Clothing,Best purchase I have made this year. Extremely satisfied.,4,2026-02-06
+REV1977,Home & Kitchen,Very disappointed. It looks cheap and doesn't work well.,2,2026-01-22
+REV1978,Home & Kitchen,"Very good product, easy to use and looks amazing.",5,2026-01-04
+REV1979,Books,Best purchase I have made this year. Extremely satisfied.,4,2026-03-09
+REV1980,Electronics,Average quality. Decent product for a standard price.,3,2026-03-19
+REV1981,Electronics,"Very good product, easy to use and looks amazing.",5,2026-02-07
+REV1982,Beauty,Best purchase I have made this year. Extremely satisfied.,5,2026-03-15
+REV1983,Beauty,Decent item. Shipping took a little longer than expected.,3,2026-03-08
+REV1984,Clothing,"Very good product, easy to use and looks amazing.",4,2026-03-09
+REV1985,Electronics,Excellent build quality and very durable. Five stars!,5,2026-03-01
+REV1986,Home & Kitchen,"Very good product, easy to use and looks amazing.",4,2026-01-21
+REV1987,Home & Kitchen,Defective item. Stopped working suddenly and smells like smoke.,2,2026-01-25
+REV1988,Beauty,Great quality for the price. Highly recommend to everyone.,5,2026-02-18
+REV1989,Home & Kitchen,Terrible product! Broke down within the first week of use.,1,2026-04-07
+REV1990,Beauty,Very disappointed. It looks cheap and doesn't work well.,1,2026-01-06
+REV1991,Beauty,Absolutely love this product! It works perfectly and arrived fast.,4,2026-01-22
+REV1992,Beauty,"Not bad, but I expected a few more features.",3,2026-03-22
+REV1993,Books,Absolutely love this product! It works perfectly and arrived fast.,4,2026-03-27
+REV1994,Beauty,"Very good product, easy to use and looks amazing.",4,2026-03-28
+REV1995,Clothing,"Very good product, easy to use and looks amazing.",5,2026-01-23
+REV1996,Electronics,Average quality. Decent product for a standard price.,3,2026-03-26
+REV1997,Beauty,"It is okay, does the job but nothing extraordinary.",3,2026-01-18
+REV1998,Electronics,Great quality for the price. Highly recommend to everyone.,4,2026-02-01
+REV1999,Books,Best purchase I have made this year. Extremely satisfied.,5,2026-01-10
